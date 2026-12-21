@@ -1,0 +1,11 @@
+{
+  "name": "soccer-mate",
+  "private": true,
+  "scripts": {
+    "dev:api": "pnpm --filter @soccer-mate/api dev",
+    "dev:web": "pnpm --filter @soccer-mate/web dev",
+    "test": "pnpm -r test",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "packageManager": "pnpm@10.28.0"
+}
