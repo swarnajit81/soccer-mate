@@ -1,0 +1,697 @@
+[
+  {
+    "brand": "Nike",
+    "slug": "nike-mercurial-vapor-16-elite",
+    "model": "Mercurial Vapor 16",
+    "tier": "Elite",
+    "upper": "synthetic",
+    "fit": "narrow",
+    "weightGrams": 190,
+    "releaseYear": 2024,
+    "priceInr": 24995,
+    "soleplates": [
+      "FG",
+      "AG"
+    ],
+    "traits": {
+      "speed": 5,
+      "touch": 3,
+      "control": 3,
+      "comfort": 3,
+      "durability": 2,
+      "protection": 2
+    },
+    "notes": "Low-cut speed boot, snug midfoot",
+    "verified": false
+  },
+  {
+    "brand": "Nike",
+    "slug": "nike-mercurial-vapor-16-academy",
+    "model": "Mercurial Vapor 16",
+    "tier": "Academy",
+    "upper": "synthetic",
+    "fit": "standard",
+    "weightGrams": 220,
+    "releaseYear": 2024,
+    "priceInr": 7495,
+    "soleplates": [
+      "FG",
+      "AG",
+      "TF",
+      "IC"
+    ],
+    "traits": {
+      "speed": 4,
+      "touch": 3,
+      "control": 3,
+      "comfort": 3,
+      "durability": 3,
+      "protection": 2
+    },
+    "notes": "MG version covers FG and AG",
+    "verified": false
+  },
+  {
+    "brand": "Nike",
+    "slug": "nike-mercurial-vapor-16-club",
+    "model": "Mercurial Vapor 16",
+    "tier": "Club",
+    "upper": "synthetic",
+    "fit": "standard",
+    "weightGrams": 235,
+    "releaseYear": 2024,
+    "priceInr": 4295,
+    "soleplates": [
+      "FG",
+      "AG",
+      "TF",
+      "IC"
+    ],
+    "traits": {
+      "speed": 3,
+      "touch": 2,
+      "control": 2,
+      "comfort": 3,
+      "durability": 3,
+      "protection": 2
+    },
+    "notes": null,
+    "verified": false
+  },
+  {
+    "brand": "Nike",
+    "slug": "nike-phantom-gx-2-elite",
+    "model": "Phantom GX 2",
+    "tier": "Elite",
+    "upper": "knit",
+    "fit": "standard",
+    "weightGrams": 200,
+    "releaseYear": 2024,
+    "priceInr": 23995,
+    "soleplates": [
+      "FG",
+      "AG"
+    ],
+    "traits": {
+      "speed": 3,
+      "touch": 5,
+      "control": 4,
+      "comfort": 3,
+      "durability": 3,
+      "protection": 2
+    },
+    "notes": "Grippy textured upper for close control",
+    "verified": false
+  },
+  {
+    "brand": "Nike",
+    "slug": "nike-phantom-gx-2-academy",
+    "model": "Phantom GX 2",
+    "tier": "Academy",
+    "upper": "synthetic",
+    "fit": "standard",
+    "weightGrams": 230,
+    "releaseYear": 2024,
+    "priceInr": 7495,
+    "soleplates": [
+      "FG",
+      "AG",
+      "TF",
+      "IC"
+    ],
+    "traits": {
+      "speed": 3,
+      "touch": 4,
+      "control": 4,
+      "comfort": 3,
+      "durability": 3,
+      "protection": 2
+    },
+    "notes": null,
+    "verified": false
+  },
+  {
+    "brand": "Nike",
+    "slug": "nike-tiempo-legend-10-elite",
+    "model": "Tiempo Legend 10",
+    "tier": "Elite",
+    "upper": "synthetic",
+    "fit": "standard",
+    "weightGrams": 215,
+    "releaseYear": 2024,
+    "priceInr": 21995,
+    "soleplates": [
+      "FG",
+      "AG"
+    ],
+    "traits": {
+      "speed": 2,
+      "touch": 5,
+      "control": 4,
+      "comfort": 5,
+      "durability": 4,
+      "protection": 4
+    },
+    "notes": "FlyTouch Plus synthetic leather, soft like leather",
+    "verified": false
+  },
+  {
+    "brand": "Nike",
+    "slug": "nike-tiempo-legend-10-academy",
+    "model": "Tiempo Legend 10",
+    "tier": "Academy",
+    "upper": "synthetic",
+    "fit": "wide",
+    "weightGrams": 245,
+    "releaseYear": 2024,
+    "priceInr": 6995,
+    "soleplates": [
+      "FG",
+      "AG",
+      "TF",
+      "IC"
+    ],
+    "traits": {
+      "speed": 2,
+      "touch": 4,
+      "control": 3,
+      "comfort": 4,
+      "durability": 4,
+      "protection": 3
+    },
+    "notes": "Roomy fit",
+    "verified": false
+  },
+  {
+    "brand": "adidas",
+    "slug": "adidas-f50-elite",
+    "model": "F50",
+    "tier": "Elite",
+    "upper": "synthetic",
+    "fit": "narrow",
+    "weightGrams": 180,
+    "releaseYear": 2024,
+    "priceInr": 23999,
+    "soleplates": [
+      "FG",
+      "AG"
+    ],
+    "traits": {
+      "speed": 5,
+      "touch": 3,
+      "control": 3,
+      "comfort": 3,
+      "durability": 2,
+      "protection": 1
+    },
+    "notes": "Very light, thin upper",
+    "verified": false
+  },
+  {
+    "brand": "adidas",
+    "slug": "adidas-f50-league",
+    "model": "F50",
+    "tier": "League",
+    "upper": "synthetic",
+    "fit": "standard",
+    "weightGrams": 220,
+    "releaseYear": 2024,
+    "priceInr": 8999,
+    "soleplates": [
+      "FG",
+      "AG",
+      "TF",
+      "IC"
+    ],
+    "traits": {
+      "speed": 4,
+      "touch": 3,
+      "control": 3,
+      "comfort": 3,
+      "durability": 3,
+      "protection": 2
+    },
+    "notes": null,
+    "verified": false
+  },
+  {
+    "brand": "adidas",
+    "slug": "adidas-predator-elite",
+    "model": "Predator",
+    "tier": "Elite",
+    "upper": "synthetic",
+    "fit": "standard",
+    "weightGrams": 215,
+    "releaseYear": 2025,
+    "priceInr": 23999,
+    "soleplates": [
+      "FG",
+      "AG"
+    ],
+    "traits": {
+      "speed": 3,
+      "touch": 4,
+      "control": 5,
+      "comfort": 4,
+      "durability": 3,
+      "protection": 3
+    },
+    "notes": "Rubber grip fins for spin and passing",
+    "verified": false
+  },
+  {
+    "brand": "adidas",
+    "slug": "adidas-predator-league",
+    "model": "Predator",
+    "tier": "League",
+    "upper": "synthetic",
+    "fit": "standard",
+    "weightGrams": 245,
+    "releaseYear": 2025,
+    "priceInr": 8999,
+    "soleplates": [
+      "FG",
+      "AG",
+      "TF",
+      "IC"
+    ],
+    "traits": {
+      "speed": 3,
+      "touch": 4,
+      "control": 4,
+      "comfort": 3,
+      "durability": 4,
+      "protection": 3
+    },
+    "notes": null,
+    "verified": false
+  },
+  {
+    "brand": "adidas",
+    "slug": "adidas-copa-pure-2-elite",
+    "model": "Copa Pure 2",
+    "tier": "Elite",
+    "upper": "leather",
+    "fit": "wide",
+    "weightGrams": 225,
+    "releaseYear": 2024,
+    "priceInr": 22999,
+    "soleplates": [
+      "FG",
+      "AG"
+    ],
+    "traits": {
+      "speed": 2,
+      "touch": 5,
+      "control": 4,
+      "comfort": 5,
+      "durability": 3,
+      "protection": 4
+    },
+    "notes": "Calf leather forefoot",
+    "verified": false
+  },
+  {
+    "brand": "adidas",
+    "slug": "adidas-copa-pure-2-league",
+    "model": "Copa Pure 2",
+    "tier": "League",
+    "upper": "leather",
+    "fit": "wide",
+    "weightGrams": 255,
+    "releaseYear": 2024,
+    "priceInr": 7999,
+    "soleplates": [
+      "FG",
+      "AG",
+      "TF",
+      "IC"
+    ],
+    "traits": {
+      "speed": 2,
+      "touch": 4,
+      "control": 3,
+      "comfort": 4,
+      "durability": 4,
+      "protection": 3
+    },
+    "notes": null,
+    "verified": false
+  },
+  {
+    "brand": "Puma",
+    "slug": "puma-future-8-ultimate",
+    "model": "Future 8",
+    "tier": "Ultimate",
+    "upper": "knit",
+    "fit": "wide",
+    "weightGrams": 205,
+    "releaseYear": 2025,
+    "priceInr": 19999,
+    "soleplates": [
+      "FG",
+      "AG"
+    ],
+    "traits": {
+      "speed": 3,
+      "touch": 4,
+      "control": 5,
+      "comfort": 4,
+      "durability": 3,
+      "protection": 2
+    },
+    "notes": "Adaptive knit, suits wider feet",
+    "verified": false
+  },
+  {
+    "brand": "Puma",
+    "slug": "puma-future-8-match",
+    "model": "Future 8",
+    "tier": "Match",
+    "upper": "knit",
+    "fit": "wide",
+    "weightGrams": 235,
+    "releaseYear": 2025,
+    "priceInr": 8499,
+    "soleplates": [
+      "FG",
+      "AG",
+      "TF",
+      "IC"
+    ],
+    "traits": {
+      "speed": 3,
+      "touch": 4,
+      "control": 4,
+      "comfort": 4,
+      "durability": 3,
+      "protection": 2
+    },
+    "notes": null,
+    "verified": false
+  },
+  {
+    "brand": "Puma",
+    "slug": "puma-ultra-5-ultimate",
+    "model": "Ultra 5",
+    "tier": "Ultimate",
+    "upper": "synthetic",
+    "fit": "narrow",
+    "weightGrams": 175,
+    "releaseYear": 2024,
+    "priceInr": 19999,
+    "soleplates": [
+      "FG",
+      "AG"
+    ],
+    "traits": {
+      "speed": 5,
+      "touch": 3,
+      "control": 3,
+      "comfort": 3,
+      "durability": 2,
+      "protection": 1
+    },
+    "notes": null,
+    "verified": false
+  },
+  {
+    "brand": "Puma",
+    "slug": "puma-ultra-5-play",
+    "model": "Ultra 5",
+    "tier": "Play",
+    "upper": "synthetic",
+    "fit": "standard",
+    "weightGrams": 240,
+    "releaseYear": 2024,
+    "priceInr": 4499,
+    "soleplates": [
+      "FG",
+      "AG",
+      "TF",
+      "IC"
+    ],
+    "traits": {
+      "speed": 3,
+      "touch": 2,
+      "control": 2,
+      "comfort": 3,
+      "durability": 3,
+      "protection": 2
+    },
+    "notes": null,
+    "verified": false
+  },
+  {
+    "brand": "Puma",
+    "slug": "puma-king-ultimate",
+    "model": "King",
+    "tier": "Ultimate",
+    "upper": "synthetic",
+    "fit": "wide",
+    "weightGrams": 220,
+    "releaseYear": 2024,
+    "priceInr": 16999,
+    "soleplates": [
+      "FG",
+      "AG"
+    ],
+    "traits": {
+      "speed": 2,
+      "touch": 4,
+      "control": 4,
+      "comfort": 5,
+      "durability": 4,
+      "protection": 4
+    },
+    "notes": "K-Better synthetic leather",
+    "verified": false
+  },
+  {
+    "brand": "Puma",
+    "slug": "puma-king-match",
+    "model": "King",
+    "tier": "Match",
+    "upper": "synthetic",
+    "fit": "wide",
+    "weightGrams": 250,
+    "releaseYear": 2024,
+    "priceInr": 6999,
+    "soleplates": [
+      "FG",
+      "AG",
+      "TF",
+      "IC"
+    ],
+    "traits": {
+      "speed": 2,
+      "touch": 4,
+      "control": 3,
+      "comfort": 4,
+      "durability": 4,
+      "protection": 3
+    },
+    "notes": null,
+    "verified": false
+  },
+  {
+    "brand": "Mizuno",
+    "slug": "mizuno-morelia-neo-iv-pro",
+    "model": "Morelia Neo IV",
+    "tier": "Pro",
+    "upper": "leather",
+    "fit": "standard",
+    "weightGrams": 210,
+    "releaseYear": 2023,
+    "priceInr": 17999,
+    "soleplates": [
+      "FG"
+    ],
+    "traits": {
+      "speed": 4,
+      "touch": 5,
+      "control": 4,
+      "comfort": 5,
+      "durability": 3,
+      "protection": 3
+    },
+    "notes": "Kangaroo leather, light for a leather boot",
+    "verified": false
+  },
+  {
+    "brand": "New Balance",
+    "slug": "new-balance-tekela-v4-pro",
+    "model": "Tekela v4+",
+    "tier": "Pro",
+    "upper": "knit",
+    "fit": "standard",
+    "weightGrams": 215,
+    "releaseYear": 2023,
+    "priceInr": 17999,
+    "soleplates": [
+      "FG"
+    ],
+    "traits": {
+      "speed": 3,
+      "touch": 4,
+      "control": 5,
+      "comfort": 4,
+      "durability": 3,
+      "protection": 2
+    },
+    "notes": null,
+    "verified": false
+  },
+  {
+    "brand": "Kipsta",
+    "slug": "kipsta-viralto-ii-leather-mg",
+    "model": "Viralto II Leather",
+    "tier": "MG",
+    "upper": "leather",
+    "fit": "wide",
+    "weightGrams": 260,
+    "releaseYear": 2023,
+    "priceInr": 4999,
+    "soleplates": [
+      "FG",
+      "AG",
+      "HG"
+    ],
+    "traits": {
+      "speed": 2,
+      "touch": 4,
+      "control": 3,
+      "comfort": 4,
+      "durability": 4,
+      "protection": 3
+    },
+    "notes": "Decathlon brand, good value",
+    "verified": false
+  },
+  {
+    "brand": "Kipsta",
+    "slug": "kipsta-clr-mg",
+    "model": "CLR",
+    "tier": "MG",
+    "upper": "synthetic",
+    "fit": "standard",
+    "weightGrams": 230,
+    "releaseYear": 2023,
+    "priceInr": 3999,
+    "soleplates": [
+      "FG",
+      "AG",
+      "HG"
+    ],
+    "traits": {
+      "speed": 4,
+      "touch": 3,
+      "control": 2,
+      "comfort": 3,
+      "durability": 3,
+      "protection": 2
+    },
+    "notes": "Decathlon speed boot",
+    "verified": false
+  },
+  {
+    "brand": "Kipsta",
+    "slug": "kipsta-agility-100-mg",
+    "model": "Agility 100",
+    "tier": "MG",
+    "upper": "synthetic",
+    "fit": "standard",
+    "weightGrams": 280,
+    "releaseYear": 2022,
+    "priceInr": 1499,
+    "soleplates": [
+      "FG",
+      "AG",
+      "HG"
+    ],
+    "traits": {
+      "speed": 2,
+      "touch": 2,
+      "control": 2,
+      "comfort": 3,
+      "durability": 3,
+      "protection": 3
+    },
+    "notes": "Entry-level, sturdy",
+    "verified": false
+  },
+  {
+    "brand": "Kipsta",
+    "slug": "kipsta-agility-100-tf",
+    "model": "Agility 100",
+    "tier": "TF",
+    "upper": "synthetic",
+    "fit": "standard",
+    "weightGrams": 290,
+    "releaseYear": 2022,
+    "priceInr": 1499,
+    "soleplates": [
+      "TF"
+    ],
+    "traits": {
+      "speed": 2,
+      "touch": 2,
+      "control": 2,
+      "comfort": 3,
+      "durability": 3,
+      "protection": 3
+    },
+    "notes": "Rubber studs for turf",
+    "verified": false
+  },
+  {
+    "brand": "Nivia",
+    "slug": "nivia-carbonite-6",
+    "model": "Carbonite 6.0",
+    "tier": "Standard",
+    "upper": "synthetic",
+    "fit": "standard",
+    "weightGrams": 260,
+    "releaseYear": 2023,
+    "priceInr": 2499,
+    "soleplates": [
+      "FG",
+      "HG"
+    ],
+    "traits": {
+      "speed": 3,
+      "touch": 2,
+      "control": 2,
+      "comfort": 3,
+      "durability": 3,
+      "protection": 2
+    },
+    "notes": "Popular budget boot in India",
+    "verified": false
+  },
+  {
+    "brand": "Nivia",
+    "slug": "nivia-ashtang",
+    "model": "Ashtang",
+    "tier": "Standard",
+    "upper": "synthetic",
+    "fit": "wide",
+    "weightGrams": 300,
+    "releaseYear": 2022,
+    "priceInr": 1299,
+    "soleplates": [
+      "HG",
+      "TF"
+    ],
+    "traits": {
+      "speed": 2,
+      "touch": 2,
+      "control": 2,
+      "comfort": 3,
+      "durability": 4,
+      "protection": 3
+    },
+    "notes": "Built for hard Indian grounds",
+    "verified": false
+  }
+]
