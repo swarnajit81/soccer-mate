@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --font-body:
+    "Archivo", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  --color-bg: #f4f3ee;
+  --color-bg-soft: #fbfaf6;
+  --color-surface: #e9e8e1;
+  --color-ink: #111311;
+  --color-ink-soft: #4a4d48;
+  --color-mute: #74776f;
+  --color-line: #d5d4cc;
+  --color-accent: #c8f031;
+  --color-accent-soft: #eefbc4;
+  --color-accent-ink: #3d4a00;
+  --color-pitch: #1d6b3a;
+  --color-pitch-2: #2a8a4c;
+  --color-pitch-line: #e8f3e6;
+  --color-pitch-soft: #d8ecd9;
+  --color-dark: #111311;
+  --color-dark-2: #1c1f1b;
+  --color-dark-3: #2b2f29;
+  --color-dark-4: #4a4d48;
+  --color-warn: #e48f00;
+
+  --radius-none: 0;
+}
+
+@utility font-condensed {
+  font-stretch: 72%;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  html,
+  body,
+  #root {
+    margin: 0;
+    padding: 0;
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+  button,
+  input,
+  textarea,
+  select {
+    font-family: inherit;
+  }
+}
+
+/* Scroll reveal: only hides content once JS has confirmed it can show it again. */
+.sm-js [data-reveal]:not([data-in]) {
+  opacity: 0;
+  transform: translateY(16px);
+}
+.sm-js [data-reveal] {
+  transition:
+    opacity 500ms ease-out,
+    transform 500ms ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .sm-js [data-reveal] {
+    transition: none;
+  }
+}
